@@ -1,0 +1,24 @@
+# ChatGPT Business Hub toolkit
+
+> Endpoints, export script and analysis tools for ChatGPT Business Hub (chatgpt.com/business-hub). Made for Codex and Claude Code. Observed in France, November and December 2026.
+
+Agents: read AGENTS.md first.
+
+## Docs
+- [Metrics](docs/01-metrics.md): what a mention counts, versions of the definition, statuses
+- [Endpoints](docs/03-api-endpoints.md): paths, headers, read and write endpoints
+- [Insights](docs/04-insights-api.md): 28 days per request, 56 days kept
+- [Discovery topics](docs/05-discovery-topics.md): top five, day by day
+- [Logs](docs/09-checking-against-logs.md): find the pages behind the mentions
+- [Profiles and access](docs/02-profiles-and-access.md)
+- [Breakdowns and filters](docs/06-breakdowns-and-filters.md)
+- [Agent insights](docs/07-agent-insights.md)
+- [Website access](docs/08-website-access.md)
+- [Feature flags](docs/10-feature-flags-and-roadmap.md)
+- [Limits](docs/11-limits-and-open-questions.md)
+
+## Scripts
+- [bh-export.js](scripts/bh-export.js): browser export, read-only
+- [import_export.py](scripts/import_export.py): archive
+- [hub_charts.py](scripts/hub_charts.py): charts
+- [hub_logs.py](scripts/hub_logs.py): pages, from the logs

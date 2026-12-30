@@ -1,0 +1,81 @@
+# Business Hub API paths found in chatgpt.com front-end bundles (16–17 Nov 2026)
+# Prefix: https://chatgpt.com/backend-api
+# /chat/frontend/* routes need x-openai-use-sheep: 1; /shopping/* routes must not send it.
+# [17/11] = first seen in the 17 Nov build. Most paths are write endpoints: see docs/03-api-endpoints.md.
+/chat/frontend/v1/business-profiles
+/chat/frontend/v1/business-profiles/creation
+/chat/frontend/v1/business-profiles/invitations   [17/11]
+/chat/frontend/v1/business-profiles/presence
+/chat/frontend/v1/business-profiles/resolve
+/chat/frontend/v1/business-profiles/shopify/connect
+/chat/frontend/v1/business-profiles/shopify/discovery
+/chat/frontend/v1/business-profiles/verification-flows
+/chat/frontend/v1/business-profiles/waitlist/{interest_type}
+/chat/frontend/v1/business-profiles/{business_profile_id}/ad-account-invitations
+/chat/frontend/v1/business-profiles/{business_profile_id}/ad-accounts
+/chat/frontend/v1/business-profiles/{business_profile_id}/ad-accounts/connect
+/chat/frontend/v1/business-profiles/{business_profile_id}/admin-view
+/chat/frontend/v1/business-profiles/{business_profile_id}/claim-preparation
+/chat/frontend/v1/business-profiles/{business_profile_id}/hide
+/chat/frontend/v1/business-profiles/{business_profile_id}/insights
+/chat/frontend/v1/business-profiles/{business_profile_id}/insights/discovery-topics
+/chat/frontend/v1/business-profiles/{business_profile_id}/invitations/accept   [17/11]
+/chat/frontend/v1/business-profiles/{business_profile_id}/invitations/decline   [17/11]
+/chat/frontend/v1/business-profiles/{business_profile_id}/manager
+/chat/frontend/v1/business-profiles/{business_profile_id}/manager/business-verification
+/chat/frontend/v1/business-profiles/{business_profile_id}/manager/fields/{field_key}
+/chat/frontend/v1/business-profiles/{business_profile_id}/manager/verification-flows/{flow_id}
+/chat/frontend/v1/business-profiles/{business_profile_id}/manager/verification-flows/{flow_id}/checks/{check_key}/challenge
+/chat/frontend/v1/business-profiles/{business_profile_id}/manager/verification-flows/{flow_id}/checks/{check_key}/strong-challenge
+/chat/frontend/v1/business-profiles/{business_profile_id}/media/uploads
+/chat/frontend/v1/business-profiles/{business_profile_id}/media/uploads/{upload_id}/abandon
+/chat/frontend/v1/business-profiles/{business_profile_id}/media/uploads/{upload_id}/finalize
+/chat/frontend/v1/business-profiles/{business_profile_id}/member-ad-accounts/preview
+/chat/frontend/v1/business-profiles/{business_profile_id}/members
+/chat/frontend/v1/business-profiles/{business_profile_id}/members/{member_id}/remove
+/chat/frontend/v1/business-profiles/{business_profile_id}/pending-identity
+/chat/frontend/v1/business-profiles/{business_profile_id}/reauthentication-compatibility
+/chat/frontend/v1/business-profiles/{business_profile_id}/share-links
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/cancel
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/change-method
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/domain-challenge
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/email-challenge
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/resume
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/shopify-challenge
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/verifications/{verification_id}/destination-confirmation
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/verifications/{verification_id}/phone-otp
+/chat/frontend/v1/business-profiles/{business_profile_id}/verification-flows/{flow_id}/verifications/{verification_id}/resend
+/chat/frontend/v1/business-profiles/{business_profile_id}/website-crawl
+/chat/frontend/v1/business-profiles/{business_profile_id}/website-crawl/recrawl
+/chat/frontend/v2/business-profiles/{business_profile_id}/members
+/shopping/business-profiles/{business_profile_id}/agent-builder/chatgpt-preview
+/shopping/business-profiles/{business_profile_id}/agent-builder/industry-eligibility
+/shopping/business-profiles/{business_profile_id}/agent-builder/insights
+/shopping/business-profiles/{business_profile_id}/agent-builder/insights/improvements
+/shopping/business-profiles/{business_profile_id}/agent-builder/insights/intents
+/shopping/business-profiles/{business_profile_id}/agent-builder/insights/quality
+/shopping/business-profiles/{business_profile_id}/agent-builder/insights/target
+/shopping/business-profiles/{business_profile_id}/agent-builder/preview
+/shopping/business-profiles/{business_profile_id}/agent-builder/v2
+/shopping/business-profiles/{business_profile_id}/agent-builder/v2/create
+/shopping/business-profiles/{business_profile_id}/agent-builder/v2/disable
+/shopping/business-profiles/{business_profile_id}/agent-builder/v2/discard
+/shopping/business-profiles/{business_profile_id}/agent-builder/v2/prepare
+/shopping/business-profiles/{business_profile_id}/agent-builder/v2/publish
+/shopping/business-profiles/{business_profile_id}/agent-builder/verification
+/shopping/business-profiles/{business_profile_id}/feed-markets
+/shopping/business-profiles/{business_profile_id}/feed-summaries
+/shopping/business-profiles/{business_profile_id}/feeds
+/shopping/business-profiles/{business_profile_id}/feeds/{feed_id}
+/shopping/business-profiles/{business_profile_id}/feeds/{feed_id}/archive
+/shopping/business-profiles/{business_profile_id}/feeds/{feed_id}/hosted-url
+/shopping/business-profiles/{business_profile_id}/feeds/{feed_id}/hosted-url/runs
+/shopping/business-profiles/{business_profile_id}/feeds/{feed_id}/hosted-url/schedule/disable
+/shopping/business-profiles/{business_profile_id}/feeds/{feed_id}/sftp
+/shopping/business-profiles/{business_profile_id}/feeds/{feed_id}/uploads
+/shopping/business-profiles/{business_profile_id}/feeds/{feed_id}/uploads/{upload_id}
+/shopping/business-profiles/{business_profile_id}/merchant-agreement
+/shopping/business-profiles/{business_profile_id}/shopify-products/connect
+/shopping/business-profiles/{business_profile_id}/shopify-products/connection
+/shopping/business-profiles/{business_profile_id}/shopify-products/disconnect

@@ -1,0 +1,13 @@
+business-hub-export-*.json
+business-hub-*.csv
+/hub.csv
+/topics.csv
+/changes.csv
+/out/
+/logs/*
+!/logs/README.txt
+/searchbot.json
+/chatgpt-user.json
+*.har
+__pycache__/
+.DS_Store

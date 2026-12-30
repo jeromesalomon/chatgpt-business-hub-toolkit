@@ -1,0 +1,2690 @@
+{
+ "tool": "chatgpt-business-hub-toolkit/bh-export",
+ "version": "1.0.0",
+ "exported_at": "2026-11-24T15:00:00Z",
+ "note": "SYNTHETIC EXAMPLE: made-up numbers, real field shapes.",
+ "profiles": [
+  {
+   "business_profile_id": "bizprof_EXAMPLE",
+   "profile": {
+    "display_name": "Example Media",
+    "profile_type": "ecommerce",
+    "relationship": "owner",
+    "scope": "public",
+    "website_url": "https://www.example.com",
+    "entity_lookup_id": null
+   },
+   "website_domain_verified": true,
+   "business_verification": {
+    "status": "approved",
+    "can_verify": true
+   },
+   "website_crawl": {
+    "status": "crawled",
+    "reason": null,
+    "last_crawled_at": "2026-11-21T12:57:32+00:00",
+    "can_request_recrawl": true,
+    "next_allowed_at": null,
+    "website_url": "https://www.example.com"
+   },
+   "insights": {
+    "analytics_scope": "non_local",
+    "identity": {
+     "reporting_scope": "website",
+     "reporting_website_label": "example.com",
+     "historical_scope": "current_verified_website",
+     "resolution_status": "resolved"
+    },
+    "entity_lookup_id": null,
+    "metadata": {
+     "available_start_date": "2026-09-28",
+     "available_end_date_exclusive": "2026-11-23",
+     "published_at": "2026-11-23T03:21:38+00:00",
+     "time_basis": "source_ingestion_day",
+     "timezone": "UTC",
+     "metric_definition_version": "nonlocal_reference_source_day_v2",
+     "missing_dates": [
+      "2026-09-30",
+      "2026-10-01",
+      "2026-10-02",
+      "2026-10-03",
+      "2026-10-04",
+      "2026-10-05",
+      "2026-10-06",
+      "2026-10-07"
+     ]
+    },
+    "days": {
+     "2026-09-28": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 382,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 10,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-09-29": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 401,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 26,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-09-30": [
+      {
+       "metric": "entity_shown",
+       "status": "unavailable",
+       "event_count": null,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 7,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-01": [
+      {
+       "metric": "entity_shown",
+       "status": "unavailable",
+       "event_count": null,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 8,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-02": [
+      {
+       "metric": "entity_shown",
+       "status": "unavailable",
+       "event_count": null,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 23,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-03": [
+      {
+       "metric": "entity_shown",
+       "status": "unavailable",
+       "event_count": null,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 9,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-04": [
+      {
+       "metric": "entity_shown",
+       "status": "unavailable",
+       "event_count": null,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 17,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-05": [
+      {
+       "metric": "entity_shown",
+       "status": "unavailable",
+       "event_count": null,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 24,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-06": [
+      {
+       "metric": "entity_shown",
+       "status": "unavailable",
+       "event_count": null,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 7,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-07": [
+      {
+       "metric": "entity_shown",
+       "status": "unavailable",
+       "event_count": null,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 22,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-08": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 354,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 7,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-09": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 322,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 19,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-10": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 407,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 8,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-11": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 361,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 8,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-12": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 441,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 19,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-13": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 315,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 24,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-14": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 331,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 13,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-15": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 461,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 26,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-16": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 449,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 7,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-17": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 447,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 24,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-18": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 401,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 7,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-19": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 549,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 13,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-20": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 311,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 23,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-21": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 519,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 10,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-22": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 374,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 19,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-23": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 336,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 23,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-24": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 330,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 24,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-25": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 378,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 23,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-26": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 508,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 11,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-27": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 326,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 24,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-28": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 446,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 26,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-29": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 348,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 17,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-30": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 324,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 23,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-10-31": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 482,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 8,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-01": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 444,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 7,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-02": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 458,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 12,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-03": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 427,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 23,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-04": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 409,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 16,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-05": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 419,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 24,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-06": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 536,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 20,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-07": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 392,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 15,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-08": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 363,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 11,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-09": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 478,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 13,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-10": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 320,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 24,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-11": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 376,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 22,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-12": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 426,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 16,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-13": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 486,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 20,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-14": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 373,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 25,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-15": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 550,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 8,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-16": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 330,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 22,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-17": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 407,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 11,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-18": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 493,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 16,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-19": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 338,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 21,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-20": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 407,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 7,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-21": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 546,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 8,
+       "unavailable_reason": null
+      }
+     ],
+     "2026-11-22": [
+      {
+       "metric": "entity_shown",
+       "status": "complete",
+       "event_count": 495,
+       "unavailable_reason": null
+      },
+      {
+       "metric": "profile_open",
+       "status": "unsupported",
+       "event_count": null,
+       "unavailable_reason": "no_supported_attribution_key"
+      },
+      {
+       "metric": "website_click",
+       "status": "observed",
+       "event_count": 23,
+       "unavailable_reason": null
+      }
+     ]
+    }
+   },
+   "topics": {
+    "days": {
+     "2026-10-12": {
+      "status": "available",
+      "total": 441,
+      "matched": 356,
+      "other": 37,
+      "unmatched": 85,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 162,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 50,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 56,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 31,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 20,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-13": {
+      "status": "available",
+      "total": 315,
+      "matched": 264,
+      "other": 28,
+      "unmatched": 51,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 117,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 70,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 24,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 20,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 5,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-14": {
+      "status": "available",
+      "total": 331,
+      "matched": 257,
+      "other": 26,
+      "unmatched": 74,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 96,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 80,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 35,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 11,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 9,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-15": {
+      "status": "available",
+      "total": 461,
+      "matched": 361,
+      "other": 113,
+      "unmatched": 100,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 57,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 94,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 43,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 31,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 23,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-16": {
+      "status": "available",
+      "total": 449,
+      "matched": 341,
+      "other": 68,
+      "unmatched": 108,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 66,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 65,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 60,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 68,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 14,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-17": {
+      "status": "available",
+      "total": 447,
+      "matched": 375,
+      "other": 32,
+      "unmatched": 72,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 128,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 113,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 58,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 34,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 10,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-18": {
+      "status": "available",
+      "total": 401,
+      "matched": 340,
+      "other": 45,
+      "unmatched": 61,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 93,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 113,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 65,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 13,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 11,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-19": {
+      "status": "available",
+      "total": 549,
+      "matched": 490,
+      "other": 107,
+      "unmatched": 59,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 113,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 120,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 91,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 40,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 19,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-20": {
+      "status": "available",
+      "total": 311,
+      "matched": 263,
+      "other": 27,
+      "unmatched": 48,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 73,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 66,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 59,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 25,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 13,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-21": {
+      "status": "available",
+      "total": 519,
+      "matched": 413,
+      "other": 36,
+      "unmatched": 106,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 159,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 42,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 98,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 48,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 30,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-22": {
+      "status": "available",
+      "total": 374,
+      "matched": 281,
+      "other": 62,
+      "unmatched": 93,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 80,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 58,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 26,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 43,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 12,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-23": {
+      "status": "available",
+      "total": 336,
+      "matched": 314,
+      "other": 102,
+      "unmatched": 22,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 70,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 50,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 52,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 23,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 17,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-24": {
+      "status": "available",
+      "total": 330,
+      "matched": 302,
+      "other": 53,
+      "unmatched": 28,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 56,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 68,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 28,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 68,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 29,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-25": {
+      "status": "available",
+      "total": 378,
+      "matched": 346,
+      "other": 63,
+      "unmatched": 32,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 82,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 71,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 53,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 27,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 50,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-26": {
+      "status": "available",
+      "total": 508,
+      "matched": 357,
+      "other": 83,
+      "unmatched": 151,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 111,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 78,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 30,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 25,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 30,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-27": {
+      "status": "available",
+      "total": 326,
+      "matched": 289,
+      "other": 38,
+      "unmatched": 37,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 127,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 33,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 20,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 52,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 19,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-28": {
+      "status": "available",
+      "total": 446,
+      "matched": 408,
+      "other": 43,
+      "unmatched": 38,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 138,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 43,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 76,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 74,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 34,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-29": {
+      "status": "available",
+      "total": 348,
+      "matched": 271,
+      "other": 46,
+      "unmatched": 77,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 65,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 57,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 31,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 49,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 23,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-30": {
+      "status": "available",
+      "total": 324,
+      "matched": 245,
+      "other": 23,
+      "unmatched": 79,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 65,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 41,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 60,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 39,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 17,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-10-31": {
+      "status": "available",
+      "total": 482,
+      "matched": 361,
+      "other": 46,
+      "unmatched": 121,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 157,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 83,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 27,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 31,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 17,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-01": {
+      "status": "available",
+      "total": 444,
+      "matched": 419,
+      "other": 64,
+      "unmatched": 25,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 66,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 87,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 64,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 79,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 59,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-02": {
+      "status": "available",
+      "total": 458,
+      "matched": 384,
+      "other": 31,
+      "unmatched": 74,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 183,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 99,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 49,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 14,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 8,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-03": {
+      "status": "available",
+      "total": 427,
+      "matched": 382,
+      "other": 45,
+      "unmatched": 45,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 83,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 66,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 85,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 68,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 35,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-04": {
+      "status": "available",
+      "total": 409,
+      "matched": 340,
+      "other": 33,
+      "unmatched": 69,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 128,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 91,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 21,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 38,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 29,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-05": {
+      "status": "available",
+      "total": 419,
+      "matched": 317,
+      "other": 43,
+      "unmatched": 102,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 130,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 59,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 27,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 43,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 15,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-06": {
+      "status": "available",
+      "total": 536,
+      "matched": 402,
+      "other": 33,
+      "unmatched": 134,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 197,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 59,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 42,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 50,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 21,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-07": {
+      "status": "available",
+      "total": 392,
+      "matched": 356,
+      "other": 56,
+      "unmatched": 36,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 69,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 58,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 106,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 53,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 14,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-08": {
+      "status": "available",
+      "total": 363,
+      "matched": 270,
+      "other": 33,
+      "unmatched": 93,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 133,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 52,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 23,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 21,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 8,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-09": {
+      "status": "available",
+      "total": 478,
+      "matched": 453,
+      "other": 36,
+      "unmatched": 25,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 221,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 87,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 48,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 46,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 15,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-10": {
+      "status": "available",
+      "total": 320,
+      "matched": 235,
+      "other": 46,
+      "unmatched": 85,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 103,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 29,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 24,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 19,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 14,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-11": {
+      "status": "available",
+      "total": 376,
+      "matched": 303,
+      "other": 52,
+      "unmatched": 73,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 72,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 68,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 31,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 61,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 19,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-12": {
+      "status": "available",
+      "total": 426,
+      "matched": 356,
+      "other": 32,
+      "unmatched": 70,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 126,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 107,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 36,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 40,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 15,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-13": {
+      "status": "available",
+      "total": 486,
+      "matched": 398,
+      "other": 106,
+      "unmatched": 88,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 132,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 41,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 68,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 33,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 18,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-14": {
+      "status": "available",
+      "total": 373,
+      "matched": 280,
+      "other": 45,
+      "unmatched": 93,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 58,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 70,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 61,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 31,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 15,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-15": {
+      "status": "available",
+      "total": 550,
+      "matched": 452,
+      "other": 70,
+      "unmatched": 98,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 155,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 126,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 32,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 48,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 21,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-16": {
+      "status": "available",
+      "total": 330,
+      "matched": 291,
+      "other": 24,
+      "unmatched": 39,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 122,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 55,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 39,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 31,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 20,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-18": {
+      "status": "available",
+      "total": 493,
+      "matched": 414,
+      "other": 51,
+      "unmatched": 79,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 150,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 86,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 58,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 47,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 22,
+        "previous_mention_count": null
+       }
+      ]
+     },
+     "2026-11-19": {
+      "status": "available",
+      "total": 338,
+      "matched": 277,
+      "other": 18,
+      "unmatched": 61,
+      "topics": [
+       {
+        "semantic_cluster_id": "asst-semc-111",
+        "semantic_cluster_label": "City guides and local tips",
+        "mention_count": 87,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-197",
+        "semantic_cluster_label": "Travel planning and itineraries",
+        "mention_count": 91,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-629",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 39,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-711",
+        "semantic_cluster_label": "Local activities, classes and venues",
+        "mention_count": 27,
+        "previous_mention_count": null
+       },
+       {
+        "semantic_cluster_id": "asst-semc-482",
+        "semantic_cluster_label": "Finding songs from lyrics and recordings",
+        "mention_count": 15,
+        "previous_mention_count": null
+       }
+      ]
+     }
+    }
+   },
+   "agent": {
+    "target_status": 200,
+    "config": {
+     "status": "published",
+     "published": true,
+     "isSuspended": false,
+     "revision": 3,
+     "eligibility": {
+      "status": "no-catalog"
+     }
+    },
+    "insights_28d": {
+     "observed_conversations": 0,
+     "multi_turn_conversations": 0,
+     "product_clicks": 0,
+     "points": [],
+     "facts_through": "2026-11-24T12:00:00+00:00",
+     "retained_from": "2026-10-25T15:00:00+00:00",
+     "coverage": "partial_observed_facts",
+     "traffic_scope": "all"
+    }
+   }
+  }
+ ]
+}
