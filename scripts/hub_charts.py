@@ -112,12 +112,12 @@ def main():
         full = [m for m in sorted({d - timedelta(d.weekday()) for d in covered}) if all(m + timedelta(i) in covered for i in range(7))]
         week = lambda t, m: sum(by[t].get(m + timedelta(i)) or 0 for i in range(7))
         tdays = [d for d in days if covered[0] <= d <= covered[-1]]
-        out.append('<h2>Topics</h2><p>Each topic has its own scale. A topic outside the top five of a day is counted in "Other topics" that day, so small topics come and go.</p>')
+        out.append('<h2>Topics</h2><p>Each topic has its own scale. A topic outside the top five of a day is counted in "Other topics" that day, so small topics come and go. Here, a gap means that the topic was not in the top five that day, or that the day is missing.</p>')
         for t in names + rest:
             sub = ''
             if len(full) > 1:
                 f, l = week(t, full[0]), week(t, full[-1])
-                sub = f'{fmt(f)} in the first full week, {fmt(l)} in the last' + (f' ({(l - f) / f:+.0%})' if f else '')
+                sub = f'{fmt(f)} in the first full week, {fmt(l)} in the last' + (f' ({(l - f) / f:+.0%})' if f >= 20 else '')
             out.append(chart(t, [(t, by[t])], tdays, marks, sub))
 
     snaps = defaultdict(dict)

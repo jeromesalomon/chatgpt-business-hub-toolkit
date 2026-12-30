@@ -62,6 +62,7 @@
         await sleep(1500);
       }
       calls.push({ method, path: path.replace(/\?.*$/, ''), status });
+      if (calls.length % 10 === 0) log(calls.length, 'requests done, about 65 to 75 per profile…');
       await sleep(opt.delayMs);
       return { status, data };
     }
@@ -75,7 +76,7 @@
       profiles = ((list.data && list.data.businesses) || []).map((b) => b.business_profile_id).filter(Boolean);
       if (!profiles.length) throw new Error('No profile found for this account.');
     }
-    log('profiles:', profiles.length);
+    log('profiles:', profiles.length, '- this takes 2 to 4 minutes per profile, keep this tab open');
 
     const result = { tool: 'chatgpt-business-hub-toolkit/bh-export', version: '1.0.0', exported_at: new Date().toISOString(), profiles: [] };
 

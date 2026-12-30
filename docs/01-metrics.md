@@ -39,7 +39,7 @@ On a website profile, read mentions as "answers that point to my site", not "ans
 
 | Read on | Version (website profiles) |
 |---|---|
-| November to December 2, 2026 | `nonlocal_reference_source_day_v2` |
+| November to December 14, 2026 | `nonlocal_reference_source_day_v2` |
 | December 28, 2026 | `nonlocal_reply_source_day_v3` |
 
 Past days are recalculated. On one website, the 15 days shared by a v2 and a v3 export all went up, by 12.6% in total, with the same clicks. The name suggests a count per answer ("reply") instead of per reference. OpenAI hasn't documented it. **Only compare periods from the same export.**
@@ -54,7 +54,7 @@ Past days are recalculated. On one website, the 15 days shared by a v2 and a v3 
 | `unavailable` (+ `missing_dates`) | No data for that day. **Not zero.** |
 | `insufficient_data` | Not enough mentions (topics) |
 
-Seen `unavailable_reason` values: `no_supported_attribution_key`, `historical_final_message_quality` (old mention days), `country_unavailable_for_entity_shown` (country breakdown of mentions).
+Seen `unavailable_reason` values: `no_supported_attribution_key`, `historical_final_message_quality` (old mention days), `coverage_unavailable` (recent mention days, seen in December), `country_unavailable_for_entity_shown` (country breakdown of mentions).
 
 ## Discovery topics
 "Discovery topics are the subjects of conversations that mention your business. Topic names may change as we refine the insights experience." Details in [5. Discovery topics](05-discovery-topics.md).

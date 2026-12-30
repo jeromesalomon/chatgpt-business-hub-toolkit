@@ -7,7 +7,7 @@ Made to be given to **Codex** or **Claude Code**: the agent reads [`AGENTS.md`](
 ## Start
 
 1. Clone this repository and open it in Codex or Claude Code.
-2. Export your data: open your Business Hub insights page in Chrome, open the console, paste [`scripts/bh-export.js`](scripts/bh-export.js). It saves a JSON file and CSV files. Put the JSON in this folder.
+2. Export your data: open your Business Hub insights page in Chrome, open the console, paste [`scripts/bh-export.js`](scripts/bh-export.js). It takes 2 to 4 minutes, shows its progress in the console, then saves a JSON file and CSV files. Put the JSON in this folder.
 3. Put your logs in `logs/`: from your CDN if you have one, or an Oncrawl log export.
 4. Ask:
 
@@ -66,7 +66,7 @@ Both are `POST` requests under `https://chatgpt.com/backend-api/chat/frontend/v1
 
 | Script | What it does |
 |---|---|
-| `scripts/bh-export.js` | Exports the 56 days: mentions, clicks, topics of each day. Read-only, nothing leaves chatgpt.com |
+| `scripts/bh-export.js` | Exports the 56 days: mentions, clicks, topics of each day. Read-only: it only talks to chatgpt.com and saves the files on your computer |
 | `scripts/import_export.py` | Adds an export to your archive, without changing older rows |
 | `scripts/hub_charts.py` | Draws mentions, clicks and topics day by day, in one HTML page |
 | `scripts/hub_logs.py` | Reads your logs and finds the pages: visits from ChatGPT, ChatGPT-User, OAI-SearchBot |

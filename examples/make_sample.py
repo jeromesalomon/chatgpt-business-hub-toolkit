@@ -26,17 +26,17 @@ for d in range(56):
         if random.random() < .2: add(at(), p, '-', CU, '198.51.100.6')
     m = random.randint(80, 160)
     k = arrivals + random.randint(-1, 1)
-    if d in range(20, 35): hub.append(f'2026-11-10,{day:%Y-%m-%d},{m},{k}')
-    if d >= 20: hub.append(f'2026-11-30,{day:%Y-%m-%d},{"" if d == 40 else round(m * 1.08)},{k}')
+    if d in range(20, 35): hub.append(f'2026-11-10,{day:%Y-%m-%d},{m},{k},nonlocal_reference_source_day_v2')
+    if d >= 20: hub.append(f'2026-11-30,{day:%Y-%m-%d},{"" if d == 40 else round(m * 1.08)},{k},nonlocal_reply_source_day_v3')
 # One monitoring tool on /city/two, every 3 hours, for the agent to spot
 for i in range(9): add(datetime(2026, 11, 28, 1, tzinfo=timezone.utc) + timedelta(hours=3 * i), '/city/two?utm_source=chatgpt.com', '-', UA, '192.0.2.77')
 (here / 'logs' / 'access.log').write_text('\n'.join(l for _, l in sorted(log)) + '\n')
-(here / 'hub.csv').write_text('snapshot_date,date_utc,mentions,clicks\n' + '\n'.join(sorted(hub)) + '\n')
+(here / 'hub.csv').write_text('snapshot_date,date_utc,mentions,clicks,definition\n' + '\n'.join(sorted(hub)) + '\n')
 (here / 'changes.csv').write_text('date_utc,path,change\n2026-11-20,/city/one,New listings\n')
 # Topics: the split of each day's mentions (own random stream, so the files above don't change)
 rnd, last = random.Random(3), {}
 for r in hub:
-    snap, day, m, _ = r.split(',')
+    snap, day, m, *_ = r.split(',')
     if snap == '2026-11-30' and m: last[day] = int(m)
 rows = []
 for n, (day, m) in enumerate(sorted(last.items())):

@@ -79,7 +79,7 @@ def summarize_profile(p, logs):
         if tail:
             m_ = sum(s[1] for s in tail)
             c_ = sum(s[2] or 0 for s in tail)
-            out.append(f'- Last {n} days with data ({tail[0][0]} to {tail[-1][0]}): {m_:,} mentions, {c_:,} clicks ({pct(c_, m_)})')
+            out.append(f'- Last {n} days that have data, between {tail[0][0]} and {tail[-1][0]}: {m_:,} mentions, {c_:,} clicks ({pct(c_, m_)})')
     top = sorted([s for s in series if s[1] is not None], key=lambda s: -s[1])[:3]
     if top:
         out.append('- Busiest days: ' + ', '.join(f'{d} ({mv:,})' for d, mv, _ in top))

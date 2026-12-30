@@ -6,14 +6,15 @@
 - A **fixed top 5** of topics: `semantic_cluster_id` (`asst-semc-NNN`), `semantic_cluster_label`, `mention_count`, `previous_mention_count`.
 - `total_mention_count = matched_mention_count + unmatched_mention_count`; `other_mention_count` = matched mentions outside the top 5.
 - `metric_definition_version: business_assistant_topics_v1`.
-- `status`: `available`, `unavailable` (no data), `insufficient_data` (covered day without mentions).
+- `status`: `available`, `unavailable` (no data), `insufficient_data` (no mention matched a topic that day).
 
 ## Rules
 - **The request body is closed.** Every extra key answers 400 `unknown_parameter`, including `limit`, `top_n`, `cursor`, `breakdown` and `filters` (even on local listings). Windows of 1 to 28 days.
 - **Use 1-day windows** to get each day's top 5.
 - **Own calendar.** Inspect `metadata.effective_start_date`, `effective_end_date_exclusive` and `covered_dates` alongside the requested dates. Topics arrive a few days after mentions. A 28-day request can return `unavailable` when some of its days are missing, while one-day requests recover the others.
 - **The dashboard shows topics only from 15 matched mentions.** The API returned a topic for a single mention.
-- On website profiles, a day's topic total equals that day's mentions. On local listings it doesn't always.
+- **Topics can cover days that are missing from the mentions.** On one profile, four days without mention data in December had a topic total. It's useful to see what happened, but don't mix the two series: these totals may be incomplete.
+- On website profiles, when both exist, a day's topic total equals that day's mentions. On local listings it doesn't always.
 
 ## Read them day by day
 Over 28 days, you get one top 5. With one request per day, you see which topics move. On one website, total mentions went down 8% in five weeks: one topic was stable, one went up 23% and one lost 56% of its mentions.

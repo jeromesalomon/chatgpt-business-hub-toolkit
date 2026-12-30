@@ -16,6 +16,7 @@ Read `docs/01-metrics.md` before you interpret a number, and `docs/03-api-endpoi
 | `scripts/import_export.py` | Adds an export to the archive |
 | `scripts/hub_charts.py` | Draws the charts, in one HTML page |
 | `scripts/hub_logs.py` | Reads the logs, finds the pages |
+| `analysis/analyze.py` | Text summary of one export |
 | `hub.csv`, `topics.csv`, `changes.csv` | The user's archive, topics and releases. Models in `templates/` |
 | `logs/` | The user's logs. Read only |
 | `examples/` | Made-up data, for a demo. Never mix it with the user's data |
@@ -39,7 +40,7 @@ Demo: use `examples/logs/access.log`, `examples/hub.csv`, `examples/topics.csv` 
 
 Ask the user to open `https://chatgpt.com/business-hub`, choose their profile, open the insights page, then paste `scripts/bh-export.js` in the browser console. Tell them it's a read-only script and that they can read it first. If you can run JavaScript in their browser yourself, ask before you do.
 
-It saves `business-hub-export-<date>.json` and CSV files in the Downloads folder.
+It takes 2 to 4 minutes per profile: the console shows the progress, and ends with `done`. It saves `business-hub-export-<date>.json` and CSV files in the Downloads folder.
 
 - **404 on every call:** wrong account, or the API changed. Say so, don't guess other endpoints.
 - **The user has another export** (Nicolas Sitter's script, an extension, a screenshot): convert it to the columns of `templates/`, and keep the original. Use `Other topics` for mentions outside the top five and `No topic` for unmatched mentions. For topics, you need one-day requests: a top five over 28 days can't be split by day.
@@ -58,10 +59,12 @@ It fills `hub.csv` and `topics.csv`. The `definition` column is the version of t
 Then draw the charts:
 
 ```bash
-python3 scripts/hub_charts.py --hub hub.csv --topics topics.csv --changes changes.csv --pages out/nov-28/daily.csv --out out/charts.html
+python3 scripts/hub_charts.py --hub hub.csv --topics topics.csv --out out/charts.html
 ```
 
-Only `--hub` is required. Open the page and look at it before you comment on it. Compare topics by number of mentions, not by share of the total: the part without a topic changes a lot from week to week.
+If you have them, add `--changes changes.csv` (releases on the timeline) and `--pages out/nov-28/daily.csv` (visits from ChatGPT, created in step 4). Open the page and look at it before you comment on it. Compare topics by number of mentions, not by share of the total: the part without a topic changes a lot from week to week.
+
+**No logs?** Stop here: answer with the mentions, the clicks and the topics, say that you can't name pages, and tell the user which days of logs you need.
 
 ## Step 3: check the logs
 
